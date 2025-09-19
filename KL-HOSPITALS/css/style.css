@@ -1,0 +1,66 @@
+body {
+  font-family: Poppins, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f6f8;
+  color: #333;
+  text-align: center;
+}
+nav {
+  background: #0077b6;
+  padding: 1em;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav h1 { margin: 0; }
+nav ul { list-style: none; display: flex; gap: 1em; }
+nav ul li a { color: #fff; text-decoration: none; }
+.container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+form input, form button {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+}
+button {
+  background: #0077b6;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover { background: #005f87; }
+.dashboard {
+  display: flex;
+  justify-content: center;
+  gap: 2em;
+  margin-top: 50px;
+}
+.card {
+  background: #fff;
+  padding: 2em;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: 0.3s;
+}
+.card:hover { transform: scale(1.05); background: #e0f7fa; }
+table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+table, th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+tr:nth-child(even) { background: #f2f2f2; }

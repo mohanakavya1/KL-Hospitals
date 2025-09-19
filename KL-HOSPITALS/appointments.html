@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KL HOSPITALS - Appointments</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h2>📅 Manage Appointments</h2>
+  <form onsubmit="return addAppointment()">
+    <input type="text" id="patientName" placeholder="Patient Name" required>
+    <input type="text" id="doctorName" placeholder="Doctor Name" required>
+    <input type="date" id="date" required>
+    <button type="submit">Book Appointment</button>
+  </form>
+  <table id="appointmentsTable">
+    <tr><th>Patient</th><th>Doctor</th><th>Date</th><th>Action</th></tr>
+  </table>
+  <script src="js/appointments.js"></script>
+</body>
+</html>
